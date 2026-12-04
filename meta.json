@@ -1,0 +1,272 @@
+{
+ "id": "w111",
+ "repo": "jugoban-utaawase",
+ "repository": "https://github.com/boku-kai/jugoban-utaawase",
+ "title": "十五番歌合",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:J%C5%ABgoban_utaawase.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/9/9d/J%C5%ABgoban_utaawase.jpg",
+   "width": 423,
+   "height": 600,
+   "license": "Public domain",
+   "artist": "Fujiwara no Korefusa (藤原伊房)",
+   "credit": "[1]",
+   "description": "Record of Poetry Match in Fifteen Rounds (十五番歌合, Jūgoban utaawase). One scroll, colored paper. Located at Maeda Ikutokukai (前田育徳会), Tokyo.",
+   "date": "11th centurydate QS:P,+1050-00-00T00:00:00Z/7"
+  }
+ ],
+ "books": [
+  {
+   "dir": "ndl/1144838",
+   "title": "複製本 (1938 年)",
+   "year": 1938,
+   "source": "https://dl.ndl.go.jp/pid/1144838",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1144838/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1144838/images/003.jpg",
+     "thumb": "ndl/1144838/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/1144838/R0000003",
+     "width": 3751,
+     "height": 2780,
+     "rect": [
+      800,
+      200,
+      1790,
+      2400
+     ]
+    },
+    {
+     "file": "ndl/1144838/images/004.jpg",
+     "thumb": "ndl/1144838/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/1144838/R0000004",
+     "width": 3751,
+     "height": 2780,
+     "rect": [
+      950,
+      280,
+      2000,
+      2320
+     ]
+    },
+    {
+     "file": "ndl/1144838/images/005.jpg",
+     "thumb": "ndl/1144838/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1144838/R0000005",
+     "width": 3751,
+     "height": 2780,
+     "rect": [
+      1000,
+      170,
+      1690,
+      2440
+     ]
+    },
+    {
+     "file": "ndl/1144838/images/006.jpg",
+     "thumb": "ndl/1144838/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1144838/R0000006",
+     "width": 3751,
+     "height": 2780,
+     "rect": [
+      790,
+      195,
+      2340,
+      2405
+     ]
+    },
+    {
+     "file": "ndl/1144838/images/007.jpg",
+     "thumb": "ndl/1144838/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1144838/R0000007",
+     "width": 3751,
+     "height": 2780,
+     "rect": [
+      860,
+      195,
+      1830,
+      2400
+     ]
+    },
+    {
+     "file": "ndl/1144838/images/008.jpg",
+     "thumb": "ndl/1144838/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/1144838/R0000008",
+     "width": 3751,
+     "height": 2780,
+     "rect": [
+      770,
+      205,
+      2260,
+      2395
+     ]
+    },
+    {
+     "file": "ndl/1144838/images/009.jpg",
+     "thumb": "ndl/1144838/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/1144838/R0000009",
+     "width": 3751,
+     "height": 2780,
+     "rect": [
+      790,
+      210,
+      1860,
+      2410
+     ]
+    },
+    {
+     "file": "ndl/1144838/images/010.jpg",
+     "thumb": "ndl/1144838/thumbs/010.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/1144838/R0000010",
+     "width": 3751,
+     "height": 2780,
+     "rect": [
+      805,
+      210,
+      1915,
+      2390
+     ]
+    },
+    {
+     "file": "ndl/1144838/images/011.jpg",
+     "thumb": "ndl/1144838/thumbs/011.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/1144838/R0000011",
+     "width": 3751,
+     "height": 2780,
+     "rect": [
+      800,
+      210,
+      1790,
+      2390
+     ]
+    },
+    {
+     "file": "ndl/1144838/images/012.jpg",
+     "thumb": "ndl/1144838/thumbs/012.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/1144838/R0000012",
+     "width": 3751,
+     "height": 2780,
+     "rect": [
+      815,
+      210,
+      1905,
+      2390
+     ]
+    },
+    {
+     "file": "ndl/1144838/images/013.jpg",
+     "thumb": "ndl/1144838/thumbs/013.jpg",
+     "frame": 13,
+     "original": "https://dl.ndl.go.jp/api/iiif/1144838/R0000013",
+     "width": 3751,
+     "height": 2780,
+     "rect": [
+      960,
+      200,
+      1830,
+      2430
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1017892",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1017892",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1017892/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1017892/images/089.jpg",
+     "thumb": "ndl/1017892/thumbs/089.jpg",
+     "frame": 89,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000089",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      680,
+      560,
+      1160,
+      1368
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1179359",
+   "title": "複製本 (1932 年)",
+   "year": 1932,
+   "source": "https://dl.ndl.go.jp/pid/1179359",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1179359/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1179359/images/046.jpg",
+     "thumb": "ndl/1179359/thumbs/046.jpg",
+     "frame": 46,
+     "original": "https://dl.ndl.go.jp/api/iiif/1179359/R0000046",
+     "width": 4120,
+     "height": 5168,
+     "rect": [
+      1002,
+      1100,
+      2290,
+      3000
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1907743",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1907743",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1907743/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1907743/images/079.jpg",
+     "thumb": "ndl/1907743/thumbs/079.jpg",
+     "frame": 79,
+     "original": "https://dl.ndl.go.jp/api/iiif/1907743/R0000079",
+     "width": 2716,
+     "height": 3877,
+     "rect": [
+      478,
+      948,
+      1732,
+      1900
+     ]
+    }
+   ]
+  }
+ ]
+}
